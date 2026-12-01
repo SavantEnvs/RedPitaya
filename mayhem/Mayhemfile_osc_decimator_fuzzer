@@ -1,0 +1,9 @@
+project: savantenvs/RedPitaya
+target: osc_decimator_fuzzer
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/osc_decimator_fuzzer/testsuite
+cmds:
+  - cmd: /mayhem/osc_decimator_fuzzer
+    libfuzzer: true
+    timeout: 5
